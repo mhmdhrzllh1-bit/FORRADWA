@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>لـ رضوى ❤️</title>
+<style>
+body{margin:0;font-family:sans-serif;background:linear-gradient(135deg,#ff758c,#ff7eb3);color:white;text-align:center;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:20px}
+.card{background:rgba(255,255,255,.15);backdrop-filter:blur(10px);padding:30px;border-radius:25px;max-width:420px;width:100%;box-shadow:0 10px 30px rgba(0,0,0,.2)}
+input{width:90%;padding:13px;border:none;border-radius:12px;text-align:center;font-size:18px;margin-top:15px;outline:none}
+button{margin-top:15px;padding:12px 25px;border:none;border-radius:12px;background:white;color:#ff4d6d;font-weight:bold;font-size:17px;cursor:pointer}
+.hidden{display:none}
+h1{font-size:28px} p{font-size:18px;line-height:1.8}
+.heart{font-size:60px;animation:beat 1s infinite}
+@keyframes beat{0%,100%{transform:scale(1)}50%{transform:scale(1.2)}}
+</style>
+</head>
+<body>
+<div class="card" id="lock">
+<div class="heart">❤️</div>
+<h1>لـ رضوى بس</h1>
+<p>اكتبي كلمة السر عشان تفتحي المفاجأة</p>
+<input type="password" id="pass" placeholder="كلمة السر">
+<br><button onclick="check()">افتحي ❤️</button>
+<p id="err"></p>
+</div>
+<div class="card hidden" id="main">
+<div class="heart">💖</div>
+<h1>رضوى ❤️</h1>
+<p>انتي أجمل حاجة حصلت في حياتي<br>
+كل يوم معاكي بيبقى أحلى من اللي قبله<br>
+بحبك أكتر مما تتخيلي والله</p>
+<p>من محمد ❤️<br>ليكي انتي بس</p>
+</div>
+<script>
+function check(){
+if(document.getElementById('pass').value=='1672006'){
+document.getElementById('lock').classList.add('hidden');
+document.getElementById('main').classList.remove('hidden');
+}else{document.getElementById('err').innerText='كلمة السر غلط يا قلبي 🥺 حاولي تاني';}
+}
+</script>
+</body>
+</html>
