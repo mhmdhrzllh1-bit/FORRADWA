@@ -6,4 +6,61 @@
 <title>لـ رضوى ❤️</title>
 <style>
 *{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',Tahoma,sans-serif}
-body{background:linear-gradient(135deg,#ff2e63,#ff8fab,#a855f7,#ff2
+body{background:linear-gradient(135deg,#ff2e63,#ff8fab,#a855f7,#ff2e63);background-size:400% 400%;animation:bg 10s infinite;color:white;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:20px;overflow:hidden}
+@keyframes bg{0%,100%{background-position:0% 50%}50%{background-position:100% 50%}}
+.card{background:rgba(0,0,0,.35);backdrop-filter:blur(10px);padding:28px;border-radius:28px;max-width:420px;width:100%;text-align:center;box-shadow:0 15px 40px rgba(0,0,0,.3)}
+.hidden{display:none}
+input{width:100%;padding:14px;border-radius:14px;border:none;text-align:center;font-size:18px;margin-top:15px;outline:none}
+button{margin-top:18px;padding:13px 28px;border:none;border-radius:14px;background:white;color:#ff2e63;font-weight:bold;font-size:17px;cursor:pointer}
+h1{font-size:27px} h2{font-size:24px;margin-bottom:10px}
+p{font-size:19px;line-height:1.9}
+.small{font-size:14px;color:#ffd6e0;margin-top:8px}
+.heart{font-size:80px;animation:beat 1.1s infinite;cursor:pointer;margin:12px 0}
+@keyframes beat{0%,100%{transform:scale(1)}30%{transform:scale(1.2)}50%{transform:scale(1)}70%{transform:scale(1.25)}}
+.float{position:fixed;bottom:-20px;animation:fl 5s linear infinite;pointer-events:none;opacity:.8}
+@keyframes fl{to{transform:translateY(-110vh) rotate(360deg);opacity:0}}
+</style>
+</head>
+<body>
+<div id="player"></div>
+<div class="card" id="p1">
+<div style="font-size:55px">🔒</div>
+<h1>فيه هدية لـ <span style="color:#ffd6e0">رضوى</span> ❤️</h1>
+<p class="small">اكتبي كلمة السر عشان تفتحيها<br>يا رضوتي</p>
+<input type="password" id="pass" placeholder="كلمة السر" inputmode="numeric">
+<br><button onclick="openSite()">افتحي الهدية ❤️</button>
+<p id="err" class="small" style="color:#ffdfdf"></p>
+<p class="small">من محمد ❤️</p>
+</div>
+<div class="card hidden" id="p2">
+<p class="small">22 مارس ❤️</p>
+<h2>لأحلى رضوى في الدنيا</h2>
+<div class="heart" onclick="next(3)">❤️</div>
+<p>ده أول يوم لينا سوا<br>وعدى عليه لحد دلوقتي تسع شهور<br>وعقبال ما يبقوا 9 سنين<br>ودايماً سوا ومع بعض<br>وربنا يخليكي ليا ويديمك في حياتي<br>يا حتة من حياتي 🫂❤️</p>
+<button onclick="next(3)">اللي بعده ❤️</button>
+</div>
+<div class="card hidden" id="p3">
+<h2>عايز أقولك حاجة ❤️</h2>
+<p>هتوحشيني أكتر من نفسي<br>وأنا بحبك أوي والله<br>ونفسي نفضل سوا لآخر العمر<br>ونفضل مع بعض على طول<br>مهما حصل ❤️</p>
+<button onclick="next(4)">آخر حاجة ❤️</button>
+</div>
+<div class="card hidden" id="p4">
+<div style="font-size:70px">💖</div>
+<h2>بحبك يا رضوى ❤️</h2>
+<p>اتعملت مخصوص ليكي انتي بس<br>من محمد ❤️</p>
+<button onclick="next(2)">شوفيها تاني 🔁</button>
+</div>
+<script>
+let tag=document.createElement('script');tag.src="https://www.youtube.com/iframe_api";document.head.appendChild(tag);
+let player;
+function onYouTubeIframeAPIReady(){player=new YT.Player('player',{height:'1',width:'1',videoId:'vQYEEWsfIbg',playerVars:{autoplay:0,loop:1,playlist:'vQYEEWsfIbg'}});}
+function openSite(){
+if(document.getElementById('pass').value=='1672006'){
+document.getElementById('p1').classList.add('hidden');
+document.getElementById('p2').classList.remove('hidden');
+if(player) player.playVideo();
+startHearts();
+}else{document.getElementById('err').innerText='كلمة السر غلط يا لوله، حاولي تاني 🥺';}
+}
+function next(n){
+for(let i=2;i<=
