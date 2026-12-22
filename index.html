@@ -63,4 +63,11 @@ startHearts();
 }else{document.getElementById('err').innerText='كلمة السر غلط يا لوله، حاولي تاني 🥺';}
 }
 function next(n){
-for(let i=2;i<=
+for(let i=2;i<=4;i++) document.getElementById('p'+i).classList.add('hidden');
+document.getElementById('p'+n).classList.remove('hidden');
+}
+function startHearts(){setInterval(()=>{let s=document.createElement('div');s.className='float';s.innerHTML='❤️';s.style.left=Math.random()*100+'vw';s.style.fontSize=(14+Math.random()*22)+'px';document.body.appendChild(s);setTimeout(()=>s.remove(),5000);},600);}
+document.getElementById('pass').addEventListener('keypress',e=>{if(e.key=='Enter') openSite();});
+</script>
+</body>
+</html>
